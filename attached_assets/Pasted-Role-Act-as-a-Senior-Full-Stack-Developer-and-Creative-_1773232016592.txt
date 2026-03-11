@@ -1,0 +1,72 @@
+Role: Act as a Senior Full-Stack Developer and Creative Director specializing in high-end web design, React 19, and Three.js. I need you to architect and code a complete, production-ready website for a luxury fine-dining restaurant named "Savor".
+
+Tech Stack Requirements:
+
+Framework: React 19 using Vite (setup configuration for easy Netlify deployment).
+Styling: Tailwind CSS v4 (use the latest CSS-first configuration or standard config if v4 is ambiguous, but aim for modern utility classes). Use elegant typography (Google Fonts: 'Playfair Display' for headings, 'Lato' or 'Montserrat' for body).
+Animation Libraries: Framer Motion (for page transitions and scroll animations) and GSAP (for complex scroll-triggered effects if needed).
+3D: React Three Fiber (@react-three/fiber) and @react-three/drei for 3D elements.
+Routing: React Router DOM v7.
+Icons: Lucide React or React Icons.
+Data Simulation: Use explicit JavaScript objects/Arrays (mock data) to simulate a backend response. Do not hardcode text in JSX; map through data.
+Design Aesthetic:
+
+Theme: Elegant, dark mode luxury (Deep Charcoal: #0a0a0a, Gold accents: #D4AF37, Cream text: #f5f5f5).
+Vibe: Sophisticated, smooth, high-performance.
+Responsiveness: Fully responsive (Mobile-first approach). Mobile menu must be a sleek drawer.
+Project Structure:
+Please generate the code in a modular way. Structure the response by file paths. Include package.json scripts if necessary.
+
+Detailed Implementation Specs:
+
+1. Data Structure (src/data/mockData.js):
+Create detailed JSON objects for:
+
+Menu Items: Categories (Appetizers, Mains, Desserts, Wine), each with name, description, price, and a placeholder image URL (use Unsplash IDs for food).
+Team: Chef profiles with name, role, bio, and image.
+Wine Collection: Vintage, region, tasting notes.
+Gallery: Array of image URLs for the restaurant ambiance.
+Testimonials: Reviews from critics.
+2. Core Components (src/components/):
+
+Navbar.jsx: Sticky, transparent background that blurs (backdrop-filter: blur) upon scroll. Elegant logo animation.
+Footer.jsx: Large, sophisticated footer with newsletter signup, quick links, and social icons.
+Hero.jsx: Full-screen. Use a 3D Canvas here. 3D Requirement: Create a floating, slowly rotating abstract geometry (like a metallic torus or sphere) representing a "dish" or abstract art, positioned next to the text. Text should animate in with a stagger effect using Framer Motion.
+PageTransition.jsx: A wrapper component using AnimatePresence to create smooth fade or slide transitions between routes.
+MenuCard.jsx: A stylized card for menu items with a hover effect (scale up, reveal price with gold color).
+3. Pages Structure (Minimum 7 Pages + Sections):
+
+A. Home (/):
+Hero Section with 3D element.
+"The Experience" Section: Parallax scrolling image with text overlay.
+Featured Dishes Carousel (horizontal scroll snapping).
+Reservation CTA: A floating, elegant card inviting users to book.
+Chef's Quote section.
+B. Menu (/menu):
+Sticky sidebar navigation for categories on Desktop.
+Grid layout for items.
+Animation: Items fade-in and slide-up as they enter the viewport.
+C. The Team (/team):
+Grid of chef profiles.
+Hover effect on images: Grayscale to Color transition with a "Read Bio" overlay.
+D. Wine Cellar (/wines):
+List layout.
+Filter functionality (sort by Red, White, Sparkling).
+Each wine card expands slightly on hover to show tasting notes.
+E. Gallery (/gallery):
+Masonry Grid Layout (CSS Grid).
+Lightbox effect: Clicking an image opens a full-screen modal with a smooth zoom transition.
+F. Private Events (/events):
+A section dedicated to booking private dining rooms.
+Include a pricing calculator (simple interactive form: guests * menu tier = estimated cost) built with React hooks.
+G. Reservations (/reservations):
+A multi-step form wizard (1. Select Date -> 2. Select Time -> 3. Guest Details -> 4. Confirm).
+Use Framer Motion for the step transitions (sliding left/right).
+Visual calendar picker (custom styled).
+4. Specific Visual Effects Requirements:
+
+Smooth Scroll: Implement smooth scrolling behavior globally.
+Cursor Effects: Optional custom cursor that changes size on hoverable elements (buttons/links) for desktop.
+Loading State: A simple, elegant loading spinner or logo animation for the initial page load.
+Output Instructions:
+Provide the complete code for the main files: App.jsx, main.jsx, index.css (Tailwind setup), and the key components and pages mentioned above. Ensure the code is clean, commented, and follows modern React best practices (hooks, functional components).

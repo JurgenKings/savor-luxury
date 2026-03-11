@@ -1,0 +1,21 @@
+packages:
+  "framer-motion": "Animations and page transitions"
+  "three": "3D rendering engine for hero section"
+  "@react-three/fiber": "React bindings for Three.js"
+  "@react-three/drei": "Useful helpers for React Three Fiber"
+  "lucide-react": "Icons for UI elements"
+  "clsx": "Class merging utility"
+  "tailwind-merge": "Class merging utility"
+
+images:
+  - path: "artifacts/savor/public/images/logo-gold.png"
+    description: "Minimalist abstract geometric letter S logo in metallic gold on a transparent background, luxury fine dining style"
+    aspect_ratio: "1:1"
+  - path: "artifacts/savor/public/images/hero-texture.png"
+    description: "Dark charcoal background with subtle brushed gold dust and elegant atmospheric lighting, luxury high-end texture"
+    aspect_ratio: "16:9"
+
+notes:
+  - All data is mocked in the frontend for this prototype.
+  - Using TanStack Query with mock promises to simulate backend interactions.
+  - Using Wouter for routing as requested by the workspace constraints.
